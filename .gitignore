@@ -1,0 +1,37 @@
+# 系统垃圾
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# 编译输出
+output/
+buildroot/output/
+buildroot_/output/
+rockdev/
+*.o
+*.a
+*.so
+*.ko
+*.mod.c
+*.order
+*.symvers
+*.img
+*.iso
+*.bin
+
+# 下载包
+buildroot/dl/
+buildroot_/dl/
+buildroot_/downloads/
+
+# 预编译工具链
+prebuilts/
+
+# Debian 临时目录
+debian/
+
+# 日志和临时文件
+*.log
+*.tmp
